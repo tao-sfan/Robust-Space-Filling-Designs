@@ -1,6 +1,6 @@
 # Supplementary R Code
 
-This folder contains three self-contained R scripts for the aircraft wing weight and induction-motor thermal-network simulations and the robust space-filling design (RSD) illustration. Both simulations use the successful-run mean, seven comparison methods, and an equal total attempt budget.
+This repository contains the codes for paper "Robust Space-Filling Design for Computer Experiments with Potential Failure Regions". It has three self-contained R scripts for the aircraft wing weight and induction-motor thermal-network simulations and the robust space-filling design (RSD) illustration. Both simulations use the successful-run mean, seven comparison methods, and an equal total attempt budget.
 
 ## Contents
 
